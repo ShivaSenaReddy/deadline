@@ -1,5 +1,5 @@
 // Deadline: 15 March 2026 (45 days from 29 Jan 2026)
-const deadline = new Date("March 15, 2026 23:59:59").getTime();
+const deadline = new Date("March 15, 2027 23:59:59").getTime();
 
 function updateCountdown() {
     const now = new Date().getTime();
